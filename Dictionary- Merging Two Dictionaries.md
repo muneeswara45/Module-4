@@ -1,39 +1,27 @@
-# Dictionary Operations in Python: Merging Two Dictionaries
+## Dictionary Operations in Python: Merging Two Dictionaries
 
 ## 🎯 Aim
-
-To write a Python program that merges **two dictionaries** and combines their key-value pairs using the dictionary unpacking operator (`**`).
+To write a Python program that merges **two dictionaries** and combines their key-value pairs.
 
 ## 🧠 Algorithm
-
 1. Define two dictionaries `dict1` and `dict2` with some key-value pairs.
-2. Define a function named `merge()` that accepts two dictionaries as arguments.
-3. Use the `**` unpacking operator to merge both dictionaries.
-4. If a key exists in both dictionaries, the value from `dict2` overwrites the value from `dict1`.
-5. Return the merged dictionary.
-6. Call the `merge()` function and print the result.
-7. End the program.
+2. Define a function `merge()` that merges the two dictionaries using the `**` unpacking operator.
+   - The merged result will combine keys from both dictionaries. If a key exists in both, the value from `dict2` will overwrite that from `dict1`.
+3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
-
-```python id="p8x2mw"
-def merge(dict1, dict2):
-    return {**dict1, **dict2}
-
-dict1 = {'a': 10, 'b': 20, 'c': 30}
-dict2 = {'d': 40, 'e': 50, 'f': 60}
-
-result = merge(dict1, dict2)
-
-print(result)
+```
+dict1={'Ten': 10,'Twenty': 20,'Thirty': 30} 
+dict2={'Thirty': 30,'Fourty': 40,'Fifty': 50}
+def merge (dict1,dict2): 
+   res={**dict1 , **dict2}
+   return res 
+dict3=merge(dict1,dict2) 
+print(dict3)
 ```
 
-## 📤 Output
+## Output
+<img width="805" height="165" alt="517737710-32bd95c1-bb42-4651-8c96-2f4be72bb4a0" src="https://github.com/user-attachments/assets/204b19f1-5b6c-45d0-afeb-81f1eeac92eb" />
 
-```text id="x8m3qv"
-{'a': 10, 'b': 20, 'c': 30, 'd': 40, 'e': 50, 'f': 60}
-```
-
-## ✅ Result
-
-Thus, the Python program to merge two dictionaries using the dictionary unpacking operator (`**`) was successfully executed.
+## Result
+thus,the program has been executed successfully.
